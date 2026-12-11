@@ -260,7 +260,7 @@ tick();
 setInterval(tick, 15000);
 
 var pressTimer = null;
-function startPress(){ pressTimer = setTimeout(openReveal, 1600); }
+function startPress(){ pressTimer = setTimeout(openReveal, 700); }
 function cancelPress(){ if (pressTimer) clearTimeout(pressTimer); }
 ['clock','statusTime','hotzone'].forEach(function(id){
   var el = document.getElementById(id);
